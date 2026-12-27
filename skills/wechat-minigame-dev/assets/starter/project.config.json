@@ -1,0 +1,10 @@
+{
+  "description": "原创 Canvas 2D 小游戏",
+  "compileType": "game",
+  "appid": "wx6ac3f5090a6b99c5",
+  "projectname": "canvas-game",
+  "setting": {
+    "es6": true
+  },
+  "isGameTourist": true
+}

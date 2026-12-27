@@ -1,0 +1,24 @@
+{
+  "name": "bubble-pop",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "test": "vitest run && python3 -m unittest discover -s tests",
+    "check": "tsc --noEmit && python3 tools/check_core.py && python3 tools/check_text.py",
+    "playtest": "node tools/playtest.mjs",
+    "build:web": "vite build --mode web",
+    "pack:xhs": "vite build --mode xhs && python3 tools/pack_xhs.py",
+    "build:wechat": "vite build --mode wechat && python3 tools/package_wechat.py",
+    "pack:toy": "vite build --mode toy && python3 tools/pack_toy.py",
+    "pack:taptap": "vite build --mode taptap && python3 tools/pack_taptap.py",
+    "build:all": "npm run check && npm run pack:xhs && npm run build:wechat && npm run pack:toy && npm run pack:taptap"
+  },
+  "devDependencies": {
+    "playwright-core": "1.65.2",
+    "typescript": "5.9.3",
+    "vite": "7.3.8",
+    "vitest": "3.2.7"
+  }
+}

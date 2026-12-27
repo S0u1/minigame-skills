@@ -1,0 +1,4 @@
+interface:
+  display_name: "独立游戏制作"
+  short_description: "从手感原型到完整试玩，按阶段打磨玩法、美术与动画并维护开发进度"
+  default_prompt: "使用 $game-production 核对当前游戏的设计、试玩入口和进度，按建议推进下一步并验证。"
